@@ -22,10 +22,11 @@ def record_wav(filepath: str, prompt: str, duration: float = 2.5, samplerate: in
 
 def prepare_my_voices() -> dict[str, str]:
     files = {
-        "janken": "janken.wav",
-        "aiko": "aiko.wav",
-        "win": "win.wav",
-        "lose": "lose.wav",
+        "janken": "audio/janken.wav",
+        "aiko": "audio/aiko.wav",
+        "win": "audio/win.wav",
+        "lose": "audio/lose.wav",
+    }
     }
     print("=== 最初に自分の声を録音します（1回だけ） ===")
     record_wav(files["janken"], "じゃんけん、ぽん！", duration=2.5)
