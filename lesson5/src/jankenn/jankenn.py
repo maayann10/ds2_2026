@@ -27,7 +27,7 @@ def prepare_my_voices() -> dict[str, str]:
         "win": "audio/win.wav",
         "lose": "audio/lose.wav",
     }
-    }
+    
     print("=== 最初に自分の声を録音します（1回だけ） ===")
     record_wav(files["janken"], "じゃんけん、ぽん！", duration=2.5)
     record_wav(files["aiko"], "あいこでしょ！", duration=2.5)
